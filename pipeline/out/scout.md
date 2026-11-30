@@ -1,11 +1,8 @@
 ## Scouted public signals (Google News RSS)
 Candidate headlines only — prefer primary product launches over rumor.
 
-1. Google Cloud Launches Gemini Enterprise for Legal - Google Cloud Press Corner [2026-08-25] (Google Cloud Press Corner)
-2. Google Launches Gemini Enterprise for Legal - Artificial Lawyer [2026-08-25] (Artificial Lawyer)
-3. Google expands Gemini Enterprise AI platform for law firms, lawyers - Reuters [2026-08-25] (Reuters)
-4. How Google Cloud’s Gemini Enterprise Financial Push At Alphabet (GOOGL) Has Changed Its Investment Story - simplywall.st [2026-08-31] (simplywall.st)
-5. Microsoft’s 60% Dragon Copilot discount forces a new way to measure digital health ROI - MarketScale [2026-08-30] (MarketScale)
-6. County To Get Some AI Help Running Things - The Rhino Times of Greensboro - [2026-08-29] (The Rhino Times of Greensboro -)
-7. Microsoft Promises Copyright Protection for Copilot Customers - UC Today [2026-08-22] (UC Today)
-8. Anthropic opens free Claude for Teachers Enterprise access to U.S. schools and districts - EdTech Innovation Hub [2026-08-30] (EdTech Innovation Hub)
+1. Microsoft Copilot AI Predicts a Very Interesting BTC Move: Up or Down? - 99Bitcoins [2026-11-26] (99Bitcoins)
+2. Pushing the US Open-Weight Frontier - Harvey [2026-11-24] (Harvey)
+3. Harvey AI to launch São Paulo team - Latin Lawyer [2026-11-24] (Latin Lawyer)
+4. OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance [2026-11-28] (BigGo Finance)
+5. Mitchell L. Hayes Recognized by Marquis Who's Who for Three Decades of Leadership in Regulated Life Sciences and for Advancing Responsible AI - 24-7 Press Release [2026-11-30] (24-7 Press Release)

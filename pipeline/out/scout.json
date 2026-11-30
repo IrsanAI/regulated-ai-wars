@@ -1,64 +1,43 @@
 {
-  "scoutedAt": "2026-08-31T15:28:59Z",
+  "scoutedAt": "2026-11-30T18:39:18Z",
   "queryCount": 8,
-  "hitCount": 8,
+  "hitCount": 5,
   "errors": [],
   "items": [
     {
-      "title": "Google Cloud Launches Gemini Enterprise for Legal - Google Cloud Press Corner",
-      "source": "Google Cloud Press Corner",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmlZd053NG9sRl9sWlp6MU9xSGpRenBhVFR2QmRGV3E5Umo2ekxUY082dmEzZEFOVXF",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "Google Launches Gemini Enterprise for Legal - Artificial Lawyer",
-      "source": "Artificial Lawyer",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2JWOXNQU3p6c0hibzc3Q0xNRWE2cWlFTk8xZ09KVnhJRUt4RFRub09qZlo4VkhpTW9",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "Google expands Gemini Enterprise AI platform for law firms, lawyers - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZk81aGh3d2lJX0FucWpwclltdnRJd3RqNVpTWnhMeGNBU3FUeWRIby1lcEpQQ3NOT1V",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "How Google Cloud’s Gemini Enterprise Financial Push At Alphabet (GOOGL) Has Changed Its Investment Story - simplywall.st",
-      "source": "simplywall.st",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1BneTJZajVaWkpYRnB6UjlyeXJ3eTFWcFRTT3E4ZVFJRTgwdkIwMnNpOEdtNUt3WTk",
-      "published": "2026-08-31",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "Microsoft’s 60% Dragon Copilot discount forces a new way to measure digital health ROI - MarketScale",
-      "source": "MarketScale",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVc0NGt2SzNnWlNVNHozQTNYV082aE5GOGo2Zm5WSnpfaDFQMm13a3JJaWlxOHVkQVJ",
-      "published": "2026-08-30",
+      "title": "Microsoft Copilot AI Predicts a Very Interesting BTC Move: Up or Down? - 99Bitcoins",
+      "source": "99Bitcoins",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWc4OUctVTd6c25iVmp4OGQ2UklHM2xVQWpWdVJxdjlheksyYWRxMjVfZ1NKOEJLLWZ",
+      "published": "2026-11-26",
       "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
     },
     {
-      "title": "County To Get Some AI Help Running Things - The Rhino Times of Greensboro -",
-      "source": "The Rhino Times of Greensboro -",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQzZyV25oTjdWOHRUMFNpM2dUa19qc1dUOVJBREFhLWlLRW5jQjgxOEVNYTBfRWtNUHd",
-      "published": "2026-08-29",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
+      "title": "Pushing the US Open-Weight Frontier - Harvey",
+      "source": "Harvey",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVkzV212N3ZjT0MwYzgzSTBINmktNDU5Z0QxS3ZRSUNpWlZaR3JVcGRIWjc0aGQwV1J",
+      "published": "2026-11-24",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "Microsoft Promises Copyright Protection for Copilot Customers - UC Today",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdU5QV19STGJkdUpxQ2ZoVjdieExIZ0twVXNfM3R5MlExVzBqZVppbERnSVFOTXZ4UHR",
-      "published": "2026-08-22",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
+      "title": "Harvey AI to launch São Paulo team - Latin Lawyer",
+      "source": "Latin Lawyer",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzVXZpTHh3Wm9YdDZKUjZBeE1TdklocTU1ZERCRDYydjdrZHAyMmtBSjVFbFVlX3I5d01",
+      "published": "2026-11-24",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "Anthropic opens free Claude for Teachers Enterprise access to U.S. schools and districts - EdTech Innovation Hub",
-      "source": "EdTech Innovation Hub",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHBhQ0hkQngtZnVxUFU2a3hNUGxIVHZEYnRqWjBsRV9SeUllUlVxYTRDaUZQMTAxVXI",
-      "published": "2026-08-30",
-      "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+      "title": "OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40% - BigGo Finance",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nVlJxWjM5MlJBT3A2MWdOdmN0cERfZ2lIWG1UNDRfSXo2eWlxU2JWRjhMOFdCVzBKdkY",
+      "published": "2026-11-28",
+      "query": "OpenAI enterprise (healthcare OR regulated OR compliance)"
+    },
+    {
+      "title": "Mitchell L. Hayes Recognized by Marquis Who's Who for Three Decades of Leadership in Regulated Life Sciences and for Advancing Responsible AI - 24-7 Press Release",
+      "source": "24-7 Press Release",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPV0I4MGpLeXFZQ2dwQWM5N0VwSlItUC1pU0kwVS1LT0l5bUVJVVVSOUwzYUpzdDdEMEZ",
+      "published": "2026-11-30",
+      "query": "\"regulated AI\" (enterprise OR vertical OR industry)"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "snapshotDate": "2026-08-31",
-    "note": "Google gains legal and finance influence via Gemini Enterprise launch; Microsoft health push raises its healthcare share; specialist influence contracts across several verticals; anthropic up in professional services. Geo paint recalibrated: intensity = confidence-weighted footprint, not land ownership.",
+    "snapshotDate": "2026-12-07",
+    "note": "Updated influences after Google finance launch, specialist Harvey rollout, Anthropic beta and issue",
     "version": "0.4.2"
   },
   "players": {
@@ -69,16 +69,16 @@
       "meta": "Contracts • Research • Compliance",
       "status": "hot",
       "influence": {
-        "google": 37,
-        "microsoft": 30,
-        "specialist": 23,
-        "anthropic": 8,
-        "openai": 2
+        "google": 39,
+        "microsoft": 27,
+        "specialist": 27,
+        "anthropic": 6,
+        "openai": 1
       },
       "trend": {
         "google": "up",
-        "microsoft": "stable",
-        "specialist": "down",
+        "microsoft": "down",
+        "specialist": "up",
         "anthropic": "down",
         "openai": "down"
       },
@@ -90,12 +90,12 @@
       "meta": "Capital Markets • KYC • Risk",
       "status": "hot",
       "influence": {
-        "google": 38,
-        "microsoft": 31,
+        "google": 42,
+        "microsoft": 29,
         "anthropic": 12,
         "openai": 8,
-        "aws": 5,
-        "specialist": 6
+        "aws": 4,
+        "specialist": 5
       },
       "trend": {
         "google": "up",
@@ -273,7 +273,7 @@
     },
     "as": {
       "dominant": "google",
-      "intensity": 0.68,
+      "intensity": 0.72,
       "trend": "up",
       "note": "Google-weighted industry narrative; relative footprint."
     },
@@ -290,142 +290,81 @@
     "Retail (Google)",
     "More Prof. Services",
     "Insurance depth",
-    "Gov vertical agents"
+    "Gov vertical agents",
+    "Legal (Specialist) — global rollout",
+    "Financial Services (Google) — expanded Gemini Enterprise"
   ],
   "events": [
     {
-      "time": "2026-08-31",
-      "text": "Google launches Gemini Enterprise for Legal, adding deep connectors and enterprise customers."
+      "time": "2026-12-03",
+      "text": "Google Cloud launches Gemini Enterprise for Financial Services, adding research agents and design partners."
     },
     {
-      "time": "2026-08-31",
-      "text": "Google expands Gemini Enterprise to Financial Services with research agent and design partners."
+      "time": "2026-12-04",
+      "text": "Anthropic adds Pre-Storage File Checks to Claude Enterprise, enhancing data security."
     },
     {
-      "time": "2026-08-31",
-      "text": "Microsoft offers 60% discount on Dragon Copilot, accelerating healthcare AI adoption."
+      "time": "2026-12-04",
+      "text": "GA-Alliance begins gradual rollout of Harvey’s Legal AI in 80 countries, boosting specialist presence."
     },
     {
-      "time": "2026-08-27",
-      "text": "D+2 refinement: Additional public detail on Gemini Enterprise Legal/FS launch customers, connectors and governance claims confirms Google momentum."
+      "time": "2026-12-07",
+      "text": "Anthropic tests Auto model router for Claude Enterprise in private beta, improving model selection."
     },
     {
-      "time": "2026-08-26",
-      "text": "D+1 snapshot: Google closes Legal gap with Microsoft; Healthcare elevated to HOT as market prices next vertical."
+      "time": "2026-12-07",
+      "text": "Clarivate makes IP data available in Harvey AI workflows, expanding specialist legal data sources."
     }
   ],
   "movers": [
     {
       "player": "google",
-      "territory": "legal",
+      "territory": "finance",
       "trend": "up",
       "delta": 4,
-      "label": "Launch customers + deep legal connectors confirm gap‑closing"
-    },
-    {
-      "player": "specialist",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share ceded to Google"
-    },
-    {
-      "player": "openai",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -1,
-      "label": "Reduced share as Google gains"
-    },
-    {
-      "player": "anthropic",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -1,
-      "label": "Reduced share as Google gains"
+      "label": "Gemini Enterprise launch adds research agents and design partners"
     },
     {
       "player": "google",
-      "territory": "finance",
+      "territory": "legal",
+      "trend": "up",
+      "delta": 2,
+      "label": "Legal AI connectors and enterprise customers grow"
+    },
+    {
+      "player": "specialist",
+      "territory": "legal",
       "trend": "up",
       "delta": 4,
-      "label": "Financial research agent + design partners reinforce momentum"
+      "label": "Harvey AI global rollout and IP data integration boost specialist share"
     },
     {
       "player": "microsoft",
       "territory": "finance",
       "trend": "down",
       "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "aws",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "specialist",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "openai",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -1,
-      "label": "Share shift to Google"
+      "label": "Share ceded to Google after finance launch"
     },
     {
       "player": "microsoft",
-      "territory": "healthcare",
-      "trend": "up",
-      "delta": 4,
-      "label": "60% Dragon Copilot discount drives adoption"
-    },
-    {
-      "player": "specialist",
-      "territory": "healthcare",
+      "territory": "legal",
       "trend": "down",
       "delta": -3,
-      "label": "Share ceded to Microsoft"
-    },
-    {
-      "player": "google",
-      "territory": "healthcare",
-      "trend": "down",
-      "delta": -1,
-      "label": "Relative loss as Microsoft gains"
-    },
-    {
-      "player": "google",
-      "territory": "lifesci",
-      "trend": "up",
-      "delta": 2,
-      "label": "Google pushes Life Sciences pipeline"
-    },
-    {
-      "player": "specialist",
-      "territory": "lifesci",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share ceded to Google"
+      "label": "Share ceded to Google and Specialist in legal"
     },
     {
       "player": "anthropic",
-      "territory": "profsvcs",
-      "trend": "up",
-      "delta": 2,
-      "label": "Claude for Teachers Enterprise expands Anthropic reach"
-    },
-    {
-      "player": "specialist",
-      "territory": "profsvcs",
+      "territory": "legal",
       "trend": "down",
       "delta": -2,
-      "label": "Share ceded to Anthropic"
+      "label": "Reduced share as Google and Specialist gain"
+    },
+    {
+      "player": "openai",
+      "territory": "legal",
+      "trend": "down",
+      "delta": -1,
+      "label": "Share eroded by Google expansion"
     }
   ]
 }

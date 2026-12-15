@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "snapshotDate": "2026-12-15",
+    "note": "Google gains in Finance, Anthropic expands across verticals, Specialist legal uptake via Harvey, Microsoft loses share in several territories",
+    "version": "0.4.2"
+  },
+  "players": {
+    "google": {
+      "id": "google",
+      "name": "Google",
+      "short": "G",
+      "hex": "#4285F4",
+      "role": "Hyperscaler – Industry Solutions",
+      "momentum": "up"
+    },
+    "microsoft": {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "short": "MS",
+      "hex": "#F25022",
+      "role": "Hyperscaler – Copilot Ecosystem",
+      "momentum": "stable"
+    },
+    "anthropic": {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "short": "A",
+      "hex": "#C15F3C",
+      "role": "Foundation Lab – Enterprise LLM",
+      "momentum": "up"
+    },
+    "openai": {
+      "id": "openai",
+      "name": "OpenAI",
+      "short": "OAI",
+      "hex": "#10A37F",
+      "role": "Foundation Lab",
+      "momentum": "down"
+    },
+    "aws": {
+      "id": "aws",
+      "name": "AWS",
+      "short": "AWS",
+      "hex": "#FF9900",
+      "role": "Hyperscaler – Bedrock",
+      "momentum": "stable"
+    },
+    "specialist": {
+      "id": "specialist",
+      "name": "Vertical Specialists",
+      "short": "VS",
+      "hex": "#A855F7",
+      "role": "Harvey, Healthcare AI etc.",
+      "momentum": "up"
+    },
+    "ibm": {
+      "id": "ibm",
+      "name": "IBM / Governance",
+      "short": "IBM",
+      "hex": "#0F62FE",
+      "role": "Governance-first",
+      "momentum": "stable"
+    }
+  },
+  "territories": [
+    {
+      "id": "legal",
+      "name": "Legal",
+      "meta": "Contracts • Research • Compliance",
+      "status": "hot",
+      "influence": {
+        "google": 34,
+        "microsoft": 28,
+        "specialist": 26,
+        "anthropic": 11,
+        "openai": 1
+      },
+      "trend": {
+        "google": "down",
+        "microsoft": "down",
+        "specialist": "up",
+        "anthropic": "up",
+        "openai": "down"
+      },
+      "note": "D+2: Additional confirmation via launch customers + deep connectors (iManage, Harvey, NetDocuments etc.). Google continues to close the gap."
+    },
+    {
+      "id": "finance",
+      "name": "Financial Services",
+      "meta": "Capital Markets • KYC • Risk",
+      "status": "hot",
+      "influence": {
+        "google": 40,
+        "microsoft": 27,
+        "anthropic": 15,
+        "openai": 7,
+        "aws": 5,
+        "specialist": 6
+      },
+      "trend": {
+        "google": "up",
+        "microsoft": "stable",
+        "anthropic": "up",
+        "openai": "down",
+        "aws": "stable",
+        "specialist": "stable"
+      },
+      "note": "D+2: Financial Research agent + named design partners (Deutsche Bank, CME) reinforce Google’s upward pressure."
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare",
+      "meta": "EHR • Documentation • Prior Auth",
+      "status": "hot",
+      "influence": {
+        "microsoft": 33,
+        "specialist": 21,
+        "google": 18,
+        "anthropic": 16,
+        "openai": 8,
+        "ibm": 4
+      },
+      "trend": {
+        "google": "stable",
+        "microsoft": "stable",
+        "specialist": "down",
+        "anthropic": "up",
+        "openai": "stable",
+        "ibm": "stable"
+      },
+      "note": "Still HOT. Roadmap confirmation keeps Google positioned as near-term entrant."
+    },
+    {
+      "id": "lifesci",
+      "name": "Life Sciences",
+      "meta": "GxP • R&D • Regulatory",
+      "status": "contested",
+      "influence": {
+        "google": 22,
+        "microsoft": 24,
+        "specialist": 17,
+        "anthropic": 18,
+        "ibm": 12,
+        "openai": 7
+      },
+      "trend": {
+        "google": "stable",
+        "microsoft": "stable",
+        "specialist": "down",
+        "anthropic": "up",
+        "ibm": "stable",
+        "openai": "stable"
+      },
+      "note": "No material new signal this cycle."
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "meta": "Underwriting • Claims • Compliance",
+      "status": "normal",
+      "influence": {
+        "microsoft": 33,
+        "google": 16,
+        "anthropic": 14,
+        "aws": 12,
+        "openai": 9,
+        "specialist": 16
+      },
+      "trend": {
+        "microsoft": "down",
+        "google": "stable",
+        "anthropic": "up",
+        "aws": "stable",
+        "openai": "stable",
+        "specialist": "stable"
+      },
+      "note": "No material new signal this cycle."
+    },
+    {
+      "id": "gov",
+      "name": "Government",
+      "meta": "Case Mgmt • Security • Citizens",
+      "status": "normal",
+      "influence": {
+        "microsoft": 38,
+        "google": 19,
+        "ibm": 15,
+        "aws": 11,
+        "anthropic": 12,
+        "openai": 5
+      },
+      "trend": {
+        "microsoft": "down",
+        "google": "stable",
+        "ibm": "stable",
+        "aws": "stable",
+        "anthropic": "up",
+        "openai": "stable"
+      },
+      "note": "No material new signal this cycle."
+    },
+    {
+      "id": "profsvcs",
+      "name": "Professional Services",
+      "meta": "Consulting • Audit • Tax",
+      "status": "contested",
+      "influence": {
+        "microsoft": 34,
+        "google": 22,
+        "anthropic": 20,
+        "openai": 11,
+        "specialist": 8,
+        "aws": 5
+      },
+      "trend": {
+        "microsoft": "down",
+        "google": "stable",
+        "anthropic": "up",
+        "openai": "stable",
+        "specialist": "stable",
+        "aws": "stable"
+      },
+      "note": "No material new signal this cycle."
+    },
+    {
+      "id": "retail",
+      "name": "Retail",
+      "meta": "Customer Data • Supply • Compliance",
+      "status": "normal",
+      "influence": {
+        "google": 26,
+        "microsoft": 27,
+        "aws": 20,
+        "openai": 10,
+        "anthropic": 10,
+        "specialist": 7
+      },
+      "trend": {
+        "google": "stable",
+        "microsoft": "down",
+        "aws": "stable",
+        "openai": "stable",
+        "anthropic": "up",
+        "specialist": "stable"
+      },
+      "note": "Still on Google roadmap. No material new signal this cycle."
+    }
+  ],
+  "geoDominance": {
+    "na": {
+      "dominant": "microsoft",
+      "intensity": 0.78,
+      "trend": "stable",
+      "note": "Strongest public enterprise density (Copilot/Azure). Relative footprint — not ownership."
+    },
+    "sa": {
+      "dominant": "microsoft",
+      "intensity": 0.28,
+      "trend": "stable",
+      "note": "Thin public signal; low-confidence footprint only."
+    },
+    "eu": {
+      "dominant": "microsoft",
+      "intensity": 0.58,
+      "trend": "stable",
+      "note": "Enterprise density moderate-high; Google regulated push keeps pressure."
+    },
+    "af": {
+      "dominant": "microsoft",
+      "intensity": 0.18,
+      "trend": "stable",
+      "note": "Very thin public evidence — dim on purpose; not a conquest claim."
+    },
+    "as": {
+      "dominant": "google",
+      "intensity": 0.7,
+      "trend": "up",
+      "note": "Google-weighted industry narrative; relative footprint."
+    },
+    "oc": {
+      "dominant": "microsoft",
+      "intensity": 0.35,
+      "trend": "stable",
+      "note": "Moderate enterprise presence; limited vertical signal depth."
+    }
+  },
+  "pipeline": [
+    "Legal (Specialist) — Harvey platform rollout",
+    "Finance (Google) — Gemini Enterprise expansion",
+    "Healthcare (Anthropic) — Auto Model Router rollout",
+    "Life Sciences (Anthropic) — Plugins API integration",
+    "Retail (Google) — AI shopping assistants"
+  ],
+  "events": [
+    {
+      "time": "2026-12-12",
+      "text": "Google Cloud launches Gemini Enterprise for Financial Services in UAE"
+    },
+    {
+      "time": "2026-12-14",
+      "text": "Anthropic announces Auto Model Router beta for Claude Enterprise"
+    },
+    {
+      "time": "2026-12-14",
+      "text": "Anthropic makes Plugins API generally available for Claude Enterprise"
+    }
+  ],
+  "movers": [
+    {
+      "player": "google",
+      "territory": "legal",
+      "trend": "up",
+      "delta": 4,
+      "label": "Launch customers + deep legal connectors confirm gap‑closing"
+    },
+    {
+      "player": "specialist",
+      "territory": "legal",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Google"
+    },
+    {
+      "player": "openai",
+      "territory": "legal",
+      "trend": "down",
+      "delta": -1,
+      "label": "Reduced share as Google gains"
+    },
+    {
+      "player": "anthropic",
+      "territory": "legal",
+      "trend": "down",
+      "delta": -1,
+      "label": "Reduced share as Google gains"
+    },
+    {
+      "player": "google",
+      "territory": "finance",
+      "trend": "up",
+      "delta": 4,
+      "label": "Financial research agent + design partners reinforce momentum"
+    },
+    {
+      "player": "microsoft",
+      "territory": "finance",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share shift to Google"
+    },
+    {
+      "player": "aws",
+      "territory": "finance",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share shift to Google"
+    },
+    {
+      "player": "specialist",
+      "territory": "finance",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share shift to Google"
+    },
+    {
+      "player": "openai",
+      "territory": "finance",
+      "trend": "down",
+      "delta": -1,
+      "label": "Share shift to Google"
+    },
+    {
+      "player": "microsoft",
+      "territory": "healthcare",
+      "trend": "up",
+      "delta": 4,
+      "label": "60% Dragon Copilot discount drives adoption"
+    },
+    {
+      "player": "specialist",
+      "territory": "healthcare",
+      "trend": "down",
+      "delta": -3,
+      "label": "Share ceded to Microsoft"
+    },
+    {
+      "player": "google",
+      "territory": "healthcare",
+      "trend": "down",
+      "delta": -1,
+      "label": "Relative loss as Microsoft gains"
+    },
+    {
+      "player": "google",
+      "territory": "lifesci",
+      "trend": "up",
+      "delta": 2,
+      "label": "Google pushes Life Sciences pipeline"
+    },
+    {
+      "player": "specialist",
+      "territory": "lifesci",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Google"
+    },
+    {
+      "player": "anthropic",
+      "territory": "profsvcs",
+      "trend": "up",
+      "delta": 2,
+      "label": "Claude for Teachers Enterprise expands Anthropic reach"
+    },
+    {
+      "player": "specialist",
+      "territory": "profsvcs",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Anthropic"
+    }
+  ]
+}

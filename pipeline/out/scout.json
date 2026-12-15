@@ -1,64 +1,64 @@
 {
-  "scoutedAt": "2026-08-31T15:28:59Z",
+  "scoutedAt": "2026-12-15T00:53:28Z",
   "queryCount": 8,
   "hitCount": 8,
   "errors": [],
   "items": [
     {
-      "title": "Google Cloud Launches Gemini Enterprise for Legal - Google Cloud Press Corner",
-      "source": "Google Cloud Press Corner",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmlZd053NG9sRl9sWlp6MU9xSGpRenBhVFR2QmRGV3E5Umo2ekxUY082dmEzZEFOVXF",
-      "published": "2026-08-25",
+      "title": "Google Cloud launches Gemini Enterprise for Financial Services - Tbreak UAE",
+      "source": "Tbreak UAE",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yUV81ZXhualdHMmw0ZWR2NlAwbDBvNkZhMTdLQXc1NFl4N3gzMDNaTnhleW9xVHIxaG1",
+      "published": "2026-12-12",
       "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
     },
     {
-      "title": "Google Launches Gemini Enterprise for Legal - Artificial Lawyer",
-      "source": "Artificial Lawyer",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2JWOXNQU3p6c0hibzc3Q0xNRWE2cWlFTk8xZ09KVnhJRUt4RFRub09qZlo4VkhpTW9",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "Google expands Gemini Enterprise AI platform for law firms, lawyers - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZk81aGh3d2lJX0FucWpwclltdnRJd3RqNVpTWnhMeGNBU3FUeWRIby1lcEpQQ3NOT1V",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "How Google Cloud’s Gemini Enterprise Financial Push At Alphabet (GOOGL) Has Changed Its Investment Story - simplywall.st",
-      "source": "simplywall.st",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1BneTJZajVaWkpYRnB6UjlyeXJ3eTFWcFRTT3E4ZVFJRTgwdkIwMnNpOEdtNUt3WTk",
-      "published": "2026-08-31",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
-    },
-    {
-      "title": "Microsoft’s 60% Dragon Copilot discount forces a new way to measure digital health ROI - MarketScale",
-      "source": "MarketScale",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVc0NGt2SzNnWlNVNHozQTNYV082aE5GOGo2Zm5WSnpfaDFQMm13a3JJaWlxOHVkQVJ",
-      "published": "2026-08-30",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
-    },
-    {
-      "title": "County To Get Some AI Help Running Things - The Rhino Times of Greensboro -",
-      "source": "The Rhino Times of Greensboro -",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQzZyV25oTjdWOHRUMFNpM2dUa19qc1dUOVJBREFhLWlLRW5jQjgxOEVNYTBfRWtNUHd",
-      "published": "2026-08-29",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
-    },
-    {
-      "title": "Microsoft Promises Copyright Protection for Copilot Customers - UC Today",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdU5QV19STGJkdUpxQ2ZoVjdieExIZ0twVXNfM3R5MlExVzBqZVppbERnSVFOTXZ4UHR",
-      "published": "2026-08-22",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
-    },
-    {
-      "title": "Anthropic opens free Claude for Teachers Enterprise access to U.S. schools and districts - EdTech Innovation Hub",
-      "source": "EdTech Innovation Hub",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHBhQ0hkQngtZnVxUFU2a3hNUGxIVHZEYnRqWjBsRV9SeUllUlVxYTRDaUZQMTAxVXI",
-      "published": "2026-08-30",
+      "title": "Anthropic Launches Auto Model Router in Beta for Claude Enterprise - Unite.AI",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzctMzhFd0lBUG5reDdfM1JQVjhMNThzeGtYd0Eyb3BsMFVzVnMxcjhDZVJoMnNXaFF",
+      "published": "2026-12-14",
       "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+    },
+    {
+      "title": "PROLIM Achieves Anthropic Select Status, Demonstrating Enterprise-Scale Claude Adoption - Bergen Record",
+      "source": "Bergen Record",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd0RMcGRFR2lpeVJRRmFFdGx6blc5R25fVDIyd1hPa3FidHh4eDRGZld3aFM5Zlo5cHR",
+      "published": "2026-12-14",
+      "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+    },
+    {
+      "title": "Anthropic makes its Plugins API generally available for Claude Enterprise - Crypto Briefing",
+      "source": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sVUJKYTd5dTc1YXJVSzNkSHBhZFZFUzhlbm02MnkxbXBNazVNTjhXODJIVmk5YjFfa1h",
+      "published": "2026-12-14",
+      "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+    },
+    {
+      "title": "Anthropic adds automatic model selection to Claude Enterprise in beta - Superpower Daily",
+      "source": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk5qSzZFZS1mWHlzNVRrR28ycDhaUDhEMFVqMHVWMml6YS12M1JraVhIaDk2TWY3bHF",
+      "published": "2026-12-14",
+      "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+    },
+    {
+      "title": "Maluenda Penal adopts Harvey AI platform - Iberian Lawyer",
+      "source": "Iberian Lawyer",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CNDc0RmtmSV84bzhsWjIyXzIwY1IzalpmU3RrSlhVeXNRQmc5Z0szcHhKeVMydnNDLUN",
+      "published": "2026-12-14",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
+    },
+    {
+      "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot - Unite.AI",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTBrR2hYaHRBSkxnQ3pMUnNpbG01dGVOUGZ5RlFvX1diMlFVWFJkSU9pbl9MeDAzd0c",
+      "published": "2026-12-14",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
+    },
+    {
+      "title": "Harvey Partners with Nevo to Bring Israeli Law to Its Platform - Harvey",
+      "source": "Harvey",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmFzY2JNSEpzZDBfTS0zNVUwajdOSDFEWG91YV90QTNtb2NPbm51YWZhN2FnMkRQdWF",
+      "published": "2026-12-10",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     }
   ]
 }

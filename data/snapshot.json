@@ -1,7 +1,7 @@
 {
   "meta": {
-    "snapshotDate": "2026-08-31",
-    "note": "Google gains legal and finance influence via Gemini Enterprise launch; Microsoft health push raises its healthcare share; specialist influence contracts across several verticals; anthropic up in professional services. Geo paint recalibrated: intensity = confidence-weighted footprint, not land ownership.",
+    "snapshotDate": "2026-12-15",
+    "note": "Google gains in Finance, Anthropic expands across verticals, Specialist legal uptake via Harvey, Microsoft loses share in several territories",
     "version": "0.4.2"
   },
   "players": {
@@ -69,17 +69,17 @@
       "meta": "Contracts • Research • Compliance",
       "status": "hot",
       "influence": {
-        "google": 37,
-        "microsoft": 30,
-        "specialist": 23,
-        "anthropic": 8,
-        "openai": 2
+        "google": 34,
+        "microsoft": 28,
+        "specialist": 26,
+        "anthropic": 11,
+        "openai": 1
       },
       "trend": {
-        "google": "up",
-        "microsoft": "stable",
-        "specialist": "down",
-        "anthropic": "down",
+        "google": "down",
+        "microsoft": "down",
+        "specialist": "up",
+        "anthropic": "up",
         "openai": "down"
       },
       "note": "D+2: Additional confirmation via launch customers + deep connectors (iManage, Harvey, NetDocuments etc.). Google continues to close the gap."
@@ -90,20 +90,20 @@
       "meta": "Capital Markets • KYC • Risk",
       "status": "hot",
       "influence": {
-        "google": 38,
-        "microsoft": 31,
-        "anthropic": 12,
-        "openai": 8,
+        "google": 40,
+        "microsoft": 27,
+        "anthropic": 15,
+        "openai": 7,
         "aws": 5,
         "specialist": 6
       },
       "trend": {
         "google": "up",
-        "microsoft": "down",
-        "anthropic": "stable",
+        "microsoft": "stable",
+        "anthropic": "up",
         "openai": "down",
-        "aws": "down",
-        "specialist": "down"
+        "aws": "stable",
+        "specialist": "stable"
       },
       "note": "D+2: Financial Research agent + named design partners (Deutsche Bank, CME) reinforce Google’s upward pressure."
     },
@@ -114,17 +114,17 @@
       "status": "hot",
       "influence": {
         "microsoft": 33,
-        "specialist": 25,
+        "specialist": 21,
         "google": 18,
-        "anthropic": 12,
+        "anthropic": 16,
         "openai": 8,
         "ibm": 4
       },
       "trend": {
-        "google": "down",
-        "microsoft": "up",
+        "google": "stable",
+        "microsoft": "stable",
         "specialist": "down",
-        "anthropic": "stable",
+        "anthropic": "up",
         "openai": "stable",
         "ibm": "stable"
       },
@@ -138,16 +138,16 @@
       "influence": {
         "google": 22,
         "microsoft": 24,
-        "specialist": 20,
-        "anthropic": 15,
+        "specialist": 17,
+        "anthropic": 18,
         "ibm": 12,
         "openai": 7
       },
       "trend": {
-        "google": "up",
+        "google": "stable",
         "microsoft": "stable",
         "specialist": "down",
-        "anthropic": "stable",
+        "anthropic": "up",
         "ibm": "stable",
         "openai": "stable"
       },
@@ -159,17 +159,17 @@
       "meta": "Underwriting • Claims • Compliance",
       "status": "normal",
       "influence": {
-        "microsoft": 35,
+        "microsoft": 33,
         "google": 16,
-        "anthropic": 12,
+        "anthropic": 14,
         "aws": 12,
         "openai": 9,
         "specialist": 16
       },
       "trend": {
-        "microsoft": "stable",
+        "microsoft": "down",
         "google": "stable",
-        "anthropic": "stable",
+        "anthropic": "up",
         "aws": "stable",
         "openai": "stable",
         "specialist": "stable"
@@ -182,19 +182,19 @@
       "meta": "Case Mgmt • Security • Citizens",
       "status": "normal",
       "influence": {
-        "microsoft": 40,
+        "microsoft": 38,
         "google": 19,
         "ibm": 15,
         "aws": 11,
-        "anthropic": 10,
+        "anthropic": 12,
         "openai": 5
       },
       "trend": {
-        "microsoft": "stable",
-        "google": "up",
+        "microsoft": "down",
+        "google": "stable",
         "ibm": "stable",
         "aws": "stable",
-        "anthropic": "stable",
+        "anthropic": "up",
         "openai": "stable"
       },
       "note": "No material new signal this cycle."
@@ -205,19 +205,19 @@
       "meta": "Consulting • Audit • Tax",
       "status": "contested",
       "influence": {
-        "microsoft": 37,
+        "microsoft": 34,
         "google": 22,
-        "anthropic": 17,
+        "anthropic": 20,
         "openai": 11,
         "specialist": 8,
         "aws": 5
       },
       "trend": {
-        "microsoft": "up",
-        "google": "up",
+        "microsoft": "down",
+        "google": "stable",
         "anthropic": "up",
         "openai": "stable",
-        "specialist": "down",
+        "specialist": "stable",
         "aws": "stable"
       },
       "note": "No material new signal this cycle."
@@ -229,18 +229,18 @@
       "status": "normal",
       "influence": {
         "google": 26,
-        "microsoft": 29,
+        "microsoft": 27,
         "aws": 20,
         "openai": 10,
-        "anthropic": 8,
+        "anthropic": 10,
         "specialist": 7
       },
       "trend": {
-        "google": "up",
-        "microsoft": "stable",
+        "google": "stable",
+        "microsoft": "down",
         "aws": "stable",
         "openai": "stable",
-        "anthropic": "stable",
+        "anthropic": "up",
         "specialist": "stable"
       },
       "note": "Still on Google roadmap. No material new signal this cycle."
@@ -273,7 +273,7 @@
     },
     "as": {
       "dominant": "google",
-      "intensity": 0.68,
+      "intensity": 0.7,
       "trend": "up",
       "note": "Google-weighted industry narrative; relative footprint."
     },
@@ -285,33 +285,24 @@
     }
   },
   "pipeline": [
-    "Healthcare (Google) — near-term",
-    "Life Sciences (Google)",
-    "Retail (Google)",
-    "More Prof. Services",
-    "Insurance depth",
-    "Gov vertical agents"
+    "Legal (Specialist) — Harvey platform rollout",
+    "Finance (Google) — Gemini Enterprise expansion",
+    "Healthcare (Anthropic) — Auto Model Router rollout",
+    "Life Sciences (Anthropic) — Plugins API integration",
+    "Retail (Google) — AI shopping assistants"
   ],
   "events": [
     {
-      "time": "2026-08-31",
-      "text": "Google launches Gemini Enterprise for Legal, adding deep connectors and enterprise customers."
+      "time": "2026-12-12",
+      "text": "Google Cloud launches Gemini Enterprise for Financial Services in UAE"
     },
     {
-      "time": "2026-08-31",
-      "text": "Google expands Gemini Enterprise to Financial Services with research agent and design partners."
+      "time": "2026-12-14",
+      "text": "Anthropic announces Auto Model Router beta for Claude Enterprise"
     },
     {
-      "time": "2026-08-31",
-      "text": "Microsoft offers 60% discount on Dragon Copilot, accelerating healthcare AI adoption."
-    },
-    {
-      "time": "2026-08-27",
-      "text": "D+2 refinement: Additional public detail on Gemini Enterprise Legal/FS launch customers, connectors and governance claims confirms Google momentum."
-    },
-    {
-      "time": "2026-08-26",
-      "text": "D+1 snapshot: Google closes Legal gap with Microsoft; Healthcare elevated to HOT as market prices next vertical."
+      "time": "2026-12-14",
+      "text": "Anthropic makes Plugins API generally available for Claude Enterprise"
     }
   ],
   "movers": [

@@ -1,64 +1,52 @@
 {
-  "scoutedAt": "2026-08-31T15:28:59Z",
+  "scoutedAt": "2026-12-21T14:31:44Z",
   "queryCount": 8,
-  "hitCount": 8,
-  "errors": [],
+  "hitCount": 6,
+  "errors": [
+    "Anthropic enterprise (Claude OR healthca: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
-      "title": "Google Cloud Launches Gemini Enterprise for Legal - Google Cloud Press Corner",
-      "source": "Google Cloud Press Corner",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmlZd053NG9sRl9sWlp6MU9xSGpRenBhVFR2QmRGV3E5Umo2ekxUY082dmEzZEFOVXF",
-      "published": "2026-08-25",
+      "title": "Morningstar, PitchBook integrate with Google Cloud Gemini Enterprise for financial services - scanx.trade",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlpFWlcxbllYcnBSdjVtNm1MeGFFN0cwZ3ZaNmM4RXpVVG1fSDA4d0lLVUQ0QXBJTUF",
+      "published": "2026-12-17",
       "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
     },
     {
-      "title": "Google Launches Gemini Enterprise for Legal - Artificial Lawyer",
-      "source": "Artificial Lawyer",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2JWOXNQU3p6c0hibzc3Q0xNRWE2cWlFTk8xZ09KVnhJRUt4RFRub09qZlo4VkhpTW9",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
+      "title": "Introducing Legal Agent Benchmark 2.0 - Harvey",
+      "source": "Harvey",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFX1JqSlNEYVVlMy1kSktrclk1Ui0zQndrRjU1c29lckw3b1NrWmRxSFJDLTJ4VjRYS0k",
+      "published": "2026-12-17",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "Google expands Gemini Enterprise AI platform for law firms, lawyers - Reuters",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZk81aGh3d2lJX0FucWpwclltdnRJd3RqNVpTWnhMeGNBU3FUeWRIby1lcEpQQ3NOT1V",
-      "published": "2026-08-25",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
+      "title": "Legal AI giant Harvey: Insurers push law firms for proof of AI governance - City AM",
+      "source": "City AM",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnltWWo0VHRMcXVuYkZkNVAtTWg3YTZxaDNfb2FGYmJSaDdMelVicGMtZnJfVTh5clp",
+      "published": "2026-12-17",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "How Google Cloud’s Gemini Enterprise Financial Push At Alphabet (GOOGL) Has Changed Its Investment Story - simplywall.st",
-      "source": "simplywall.st",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1BneTJZajVaWkpYRnB6UjlyeXJ3eTFWcFRTT3E4ZVFJRTgwdkIwMnNpOEdtNUt3WTk",
-      "published": "2026-08-31",
-      "query": "\"Gemini Enterprise\" (Legal OR \"Financial Services\" OR Healthcare)"
+      "title": "SLF Adopts Harvey Legal AI Across Its Entire Professional Network - Unite.AI",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHF1N3oyY0dhSlJwSkpjMkJ5dXhBMzAxVzYxWndWZnh6Z2RMcjMtalpsU0t6bnBuQlB",
+      "published": "2026-12-15",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "Microsoft’s 60% Dragon Copilot discount forces a new way to measure digital health ROI - MarketScale",
-      "source": "MarketScale",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVc0NGt2SzNnWlNVNHozQTNYV082aE5GOGo2Zm5WSnpfaDFQMm13a3JJaWlxOHVkQVJ",
-      "published": "2026-08-30",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
+      "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot - Unite.AI",
+      "source": "Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTBrR2hYaHRBSkxnQ3pMUnNpbG01dGVOUGZ5RlFvX1diMlFVWFJkSU9pbl9MeDAzd0c",
+      "published": "2026-12-14",
+      "query": "\"Harvey AI\" OR \"Harvey legal\" AI"
     },
     {
-      "title": "County To Get Some AI Help Running Things - The Rhino Times of Greensboro -",
-      "source": "The Rhino Times of Greensboro -",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RQzZyV25oTjdWOHRUMFNpM2dUa19qc1dUOVJBREFhLWlLRW5jQjgxOEVNYTBfRWtNUHd",
-      "published": "2026-08-29",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
-    },
-    {
-      "title": "Microsoft Promises Copyright Protection for Copilot Customers - UC Today",
-      "source": "UC Today",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdU5QV19STGJkdUpxQ2ZoVjdieExIZ0twVXNfM3R5MlExVzBqZVppbERnSVFOTXZ4UHR",
-      "published": "2026-08-22",
-      "query": "Microsoft Copilot (healthcare OR legal OR insurance OR government)"
-    },
-    {
-      "title": "Anthropic opens free Claude for Teachers Enterprise access to U.S. schools and districts - EdTech Innovation Hub",
-      "source": "EdTech Innovation Hub",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHBhQ0hkQngtZnVxUFU2a3hNUGxIVHZEYnRqWjBsRV9SeUllUlVxYTRDaUZQMTAxVXI",
-      "published": "2026-08-30",
-      "query": "Anthropic enterprise (Claude OR healthcare OR legal)"
+      "title": "AI Tracker: Ellipsis Health lands $70M - Modern Healthcare",
+      "source": "Modern Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXB",
+      "published": "2026-12-18",
+      "query": "OpenAI enterprise (healthcare OR regulated OR compliance)"
     }
   ]
 }

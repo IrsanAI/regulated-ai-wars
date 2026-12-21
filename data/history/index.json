@@ -27,7 +27,14 @@
       "label": "Signal draft \u2014 2026-08-31",
       "file": "2026-08-31.json",
       "note": "Google gains legal and finance influence via Gemini Enterprise launch; Microsoft health push raises its healthcare share; specialist influence contracts across several verticals; anthropic up in professional services."
+    },
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "label": "Signal draft \u2014 2026-12-21",
+      "file": "2026-12-21.json",
+      "note": "Google gains in finance and legal; Harvey boosts specialist across legal, insurance, professional services; minor shifts in healthcare"
     }
   ],
-  "current": "2026-08-31"
+  "current": "2026-12-21"
 }

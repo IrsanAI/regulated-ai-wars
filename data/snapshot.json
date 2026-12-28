@@ -1,7 +1,7 @@
 {
   "meta": {
-    "snapshotDate": "2026-08-31",
-    "note": "Google gains legal and finance influence via Gemini Enterprise launch; Microsoft health push raises its healthcare share; specialist influence contracts across several verticals; anthropic up in professional services. Geo paint recalibrated: intensity = confidence-weighted footprint, not land ownership.",
+    "snapshotDate": "2026-12-28",
+    "note": "Microsoft gains in Insurance and Professional Services; Anthropic rises in Healthcare, Life Sciences and Retail; Google stable overall; minor shifts across territories.",
     "version": "0.4.2"
   },
   "players": {
@@ -113,18 +113,18 @@
       "meta": "EHR • Documentation • Prior Auth",
       "status": "hot",
       "influence": {
-        "microsoft": 33,
+        "microsoft": 30,
         "specialist": 25,
         "google": 18,
-        "anthropic": 12,
+        "anthropic": 15,
         "openai": 8,
         "ibm": 4
       },
       "trend": {
         "google": "down",
-        "microsoft": "up",
+        "microsoft": "down",
         "specialist": "down",
-        "anthropic": "stable",
+        "anthropic": "up",
         "openai": "stable",
         "ibm": "stable"
       },
@@ -136,18 +136,18 @@
       "meta": "GxP • R&D • Regulatory",
       "status": "contested",
       "influence": {
-        "google": 22,
-        "microsoft": 24,
-        "specialist": 20,
-        "anthropic": 15,
+        "google": 20,
+        "microsoft": 25,
+        "specialist": 18,
+        "anthropic": 18,
         "ibm": 12,
         "openai": 7
       },
       "trend": {
-        "google": "up",
-        "microsoft": "stable",
+        "google": "down",
+        "microsoft": "up",
         "specialist": "down",
-        "anthropic": "stable",
+        "anthropic": "up",
         "ibm": "stable",
         "openai": "stable"
       },
@@ -159,20 +159,20 @@
       "meta": "Underwriting • Claims • Compliance",
       "status": "normal",
       "influence": {
-        "microsoft": 35,
+        "microsoft": 40,
         "google": 16,
         "anthropic": 12,
         "aws": 12,
-        "openai": 9,
-        "specialist": 16
+        "openai": 7,
+        "specialist": 13
       },
       "trend": {
-        "microsoft": "stable",
+        "microsoft": "up",
         "google": "stable",
         "anthropic": "stable",
         "aws": "stable",
-        "openai": "stable",
-        "specialist": "stable"
+        "openai": "down",
+        "specialist": "down"
       },
       "note": "No material new signal this cycle."
     },
@@ -205,18 +205,18 @@
       "meta": "Consulting • Audit • Tax",
       "status": "contested",
       "influence": {
-        "microsoft": 37,
-        "google": 22,
-        "anthropic": 17,
-        "openai": 11,
-        "specialist": 8,
+        "microsoft": 41,
+        "google": 21,
+        "anthropic": 18,
+        "openai": 9,
+        "specialist": 6,
         "aws": 5
       },
       "trend": {
         "microsoft": "up",
-        "google": "up",
+        "google": "down",
         "anthropic": "up",
-        "openai": "stable",
+        "openai": "down",
         "specialist": "down",
         "aws": "stable"
       },
@@ -228,19 +228,19 @@
       "meta": "Customer Data • Supply • Compliance",
       "status": "normal",
       "influence": {
-        "google": 26,
+        "google": 24,
         "microsoft": 29,
         "aws": 20,
         "openai": 10,
-        "anthropic": 8,
+        "anthropic": 10,
         "specialist": 7
       },
       "trend": {
-        "google": "up",
+        "google": "down",
         "microsoft": "stable",
         "aws": "stable",
         "openai": "stable",
-        "anthropic": "stable",
+        "anthropic": "up",
         "specialist": "stable"
       },
       "note": "Still on Google roadmap. No material new signal this cycle."
@@ -290,142 +290,144 @@
     "Retail (Google)",
     "More Prof. Services",
     "Insurance depth",
-    "Gov vertical agents"
+    "Gov vertical agents",
+    "Education (Google Cloud) — near-term",
+    "Insurance (Microsoft Copilot) — near-term"
   ],
   "events": [
     {
-      "time": "2026-08-31",
-      "text": "Google launches Gemini Enterprise for Legal, adding deep connectors and enterprise customers."
+      "time": "2026-12-23",
+      "text": "Kuwait University modernizes academic and research infrastructure with Google Cloud and Gemini Enterprise."
     },
     {
-      "time": "2026-08-31",
-      "text": "Google expands Gemini Enterprise to Financial Services with research agent and design partners."
+      "time": "2026-12-25",
+      "text": "Henderson Brothers streamlines insurance service management with Microsoft Copilot Studio."
     },
     {
-      "time": "2026-08-31",
-      "text": "Microsoft offers 60% discount on Dragon Copilot, accelerating healthcare AI adoption."
+      "time": "2026-12-22",
+      "text": "Acora One launches four new AI services to help UK SMEs adopt Microsoft Copilot safely."
     },
     {
-      "time": "2026-08-27",
-      "text": "D+2 refinement: Additional public detail on Gemini Enterprise Legal/FS launch customers, connectors and governance claims confirms Google momentum."
+      "time": "2026-12-26",
+      "text": "Anthropic releases Claude upgrades focusing on safety and enterprise AI."
     },
     {
-      "time": "2026-08-26",
-      "text": "D+1 snapshot: Google closes Legal gap with Microsoft; Healthcare elevated to HOT as market prices next vertical."
+      "time": "2026-12-21",
+      "text": "Claude Opus 5.6 and Claude Sonnet 5.6 integrated into GitHub Copilot."
     }
   ],
   "movers": [
     {
-      "player": "google",
-      "territory": "legal",
-      "trend": "up",
-      "delta": 4,
-      "label": "Launch customers + deep legal connectors confirm gap‑closing"
-    },
-    {
-      "player": "specialist",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share ceded to Google"
-    },
-    {
-      "player": "openai",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -1,
-      "label": "Reduced share as Google gains"
-    },
-    {
-      "player": "anthropic",
-      "territory": "legal",
-      "trend": "down",
-      "delta": -1,
-      "label": "Reduced share as Google gains"
-    },
-    {
-      "player": "google",
-      "territory": "finance",
-      "trend": "up",
-      "delta": 4,
-      "label": "Financial research agent + design partners reinforce momentum"
-    },
-    {
       "player": "microsoft",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "aws",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "specialist",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -2,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "openai",
-      "territory": "finance",
-      "trend": "down",
-      "delta": -1,
-      "label": "Share shift to Google"
-    },
-    {
-      "player": "microsoft",
-      "territory": "healthcare",
+      "territory": "insurance",
       "trend": "up",
-      "delta": 4,
-      "label": "60% Dragon Copilot discount drives adoption"
+      "delta": 5,
+      "label": "Copilot Studio adoption boosts market share"
     },
     {
       "player": "specialist",
-      "territory": "healthcare",
+      "territory": "insurance",
       "trend": "down",
       "delta": -3,
       "label": "Share ceded to Microsoft"
     },
     {
-      "player": "google",
+      "player": "openai",
+      "territory": "insurance",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Microsoft"
+    },
+    {
+      "player": "microsoft",
       "territory": "healthcare",
       "trend": "down",
-      "delta": -1,
-      "label": "Relative loss as Microsoft gains"
+      "delta": -3,
+      "label": "Anthropic safety upgrades shift some clients"
+    },
+    {
+      "player": "anthropic",
+      "territory": "healthcare",
+      "trend": "up",
+      "delta": 3,
+      "label": "Claude safety upgrades attract healthcare clients"
+    },
+    {
+      "player": "microsoft",
+      "territory": "lifesci",
+      "trend": "up",
+      "delta": 1,
+      "label": "Increased AI services for life sciences"
+    },
+    {
+      "player": "anthropic",
+      "territory": "lifesci",
+      "trend": "up",
+      "delta": 3,
+      "label": "Claude 3D builds drive adoption"
     },
     {
       "player": "google",
       "territory": "lifesci",
-      "trend": "up",
-      "delta": 2,
-      "label": "Google pushes Life Sciences pipeline"
+      "trend": "down",
+      "delta": -2,
+      "label": "Relative share dip"
     },
     {
       "player": "specialist",
       "territory": "lifesci",
       "trend": "down",
       "delta": -2,
-      "label": "Share ceded to Google"
+      "label": "Share shift to Anthropic"
+    },
+    {
+      "player": "microsoft",
+      "territory": "profsvcs",
+      "trend": "up",
+      "delta": 4,
+      "label": "Copilot for SMEs expands professional services"
+    },
+    {
+      "player": "specialist",
+      "territory": "profsvcs",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Microsoft"
+    },
+    {
+      "player": "openai",
+      "territory": "profsvcs",
+      "trend": "down",
+      "delta": -2,
+      "label": "Share ceded to Microsoft"
     },
     {
       "player": "anthropic",
       "territory": "profsvcs",
       "trend": "up",
-      "delta": 2,
-      "label": "Claude for Teachers Enterprise expands Anthropic reach"
+      "delta": 1,
+      "label": "GitHub Copilot integration"
     },
     {
-      "player": "specialist",
+      "player": "google",
       "territory": "profsvcs",
       "trend": "down",
+      "delta": -1,
+      "label": "Relative shift"
+    },
+    {
+      "player": "anthropic",
+      "territory": "retail",
+      "trend": "up",
+      "delta": 2,
+      "label": "Claude 3D builds influence retail design"
+    },
+    {
+      "player": "google",
+      "territory": "retail",
+      "trend": "down",
       "delta": -2,
-      "label": "Share ceded to Anthropic"
+      "label": "Relative shift"
     }
   ]
 }
